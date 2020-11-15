@@ -10,5 +10,5 @@ Welcome to the Developer Notes!
 
 _ _Italic_ _
 
-`{backtick}Code{backtick}`
+```Code```
 
