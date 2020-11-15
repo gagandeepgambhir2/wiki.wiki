@@ -6,7 +6,7 @@ Welcome to the Developer Notes!
 
 ### ###H3
 
-****Bold****
+** **Bold** **
 
 _Italic_
 
