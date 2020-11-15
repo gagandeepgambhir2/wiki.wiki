@@ -8,7 +8,7 @@ Welcome to the Developer Notes!
 
 ** **Bold** **
 
-_Italic_
+_ _Italic_ _
 
-`Code`
+` `Code` `
 
